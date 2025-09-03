@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <title>AI Soulmate Generator - Free Online Portrait Creation Tool | Soulmate Drawing</title>
+    <meta name="description" content="Powerful AI soulmate generator supporting multiple style customizations. Input your preferences and traits to create unique ideal partner portraits. Supports realistic, cartoon, oil painting, and more artistic styles.">
+    <meta name="keywords" content="AI generator,soulmate generator,AI portrait tool,free AI drawing,ideal partner generation,personalized AI art,intelligent portrait generation">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="canonical" href="https://soulmate-drawing.online/pages/ai-generator.html">
+    <link rel="stylesheet" href="../assets/css/main.css">
+    
+    <script defer data-domain="soulmate-drawing.online" src="https://click.pageview.click/js/script.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="main-nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="/" class="logo-link">
+                        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=40&h=40&fit=crop&crop=face" alt="Logo" width="40" height="40">
+                        <span>Soulmate Drawing</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/pages/ai-generator.html" class="active">AI Generator</a></li>
+                    <li><a href="/pages/gallery.html">Gallery</a></li>
+                    <li><a href="/blog/">Blog</a></li>
+                    <li><a href="/pages/about.html">About</a></li>
+                    <li><a href="/pages/contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>AI Soulmate Generator</h1>
+                <p>Use cutting-edge AI technology to generate unique portraits of your ideal partner</p>
+            </div>
+        </section>
+
+        <section class="generator-section">
+            <div class="container">
+                <div class="generator-grid">
+                    <div class="generator-form">
+                        <h2>Personal Information Settings</h2>
+                        <form class="ai-form">
+                            <div class="form-group">
+                                <label>Your Gender</label>
+                                <select name="user_gender" required>
+                                    <option value="">Please select</option>
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Ideal Partner Gender</label>
+                                <select name="partner_gender" required>
+                                    <option value="">Please select</option>
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                    <option value="any">Any</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Your Birthday</label>
+                                <input type="date" name="birthday" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Your Zodiac Sign</label>
+                                <select name="zodiac">
+                                    <option value="">Please select</option>
+                                    <option value="aries">Aries</option>
+                                    <option value="taurus">Taurus</option>
+                                    <option value="gemini">Gemini</option>
+                                    <option value="cancer">Cancer</option>
+                                    <option value="leo">Leo</option>
+                                    <option value="virgo">Virgo</option>
+                                    <option value="libra">Libra</option>
+                                    <option value="scorpio">Scorpio</option>
+                                    <option value="sagittarius">Sagittarius</option>
+                                    <option value="capricorn">Capricorn</option>
+                                    <option value="aquarius">Aquarius</option>
+                                    <option value="pisces">Pisces</option>
+                                </select>
+                            </div>
+
+                            <h3>Ideal Partner Characteristics</h3>
+                            
+                            <div class="form-group">
+                                <label>Age Range</label>
+                                <div class="age-range">
+                                    <input type="range" name="min_age" min="18" max="60" value="25">
+                                    <span>to</span>
+                                    <input type="range" name="max_age" min="18" max="60" value="35">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Physical Features</label>
+                                <textarea name="appearance" rows="4" placeholder="Describe your ideal partner's physical features, such as: gentle eyes, smiling lips, elegant demeanor, etc..."></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Personality Traits</label>
+                                <div class="checkbox-group">
+                                    <label><input type="checkbox" name="personality" value="gentle"> Gentle</label>
+                                    <label><input type="checkbox" name="personality" value="humorous"> Humorous</label>
+                                    <label><input type="checkbox" name="personality" value="intelligent"> Intelligent</label>
+                                    <label><input type="checkbox" name="personality" value="caring"> Caring</label>
+                                    <label><input type="checkbox" name="personality" value="confident"> Confident</label>
+                                    <label><input type="checkbox" name="personality" value="romantic"> Romantic</label>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Art Style</label>
+                                <select name="art_style" required>
+                                    <option value="">Please select</option>
+                                    <option value="realistic">Realistic Style</option>
+                                    <option value="anime">Anime Style</option>
+                                    <option value="oil_painting">Oil Painting Style</option>
+                                    <option value="watercolor">Watercolor Style</option>
+                                    <option value="sketch">Sketch Style</option>
+                                    <option value="digital_art">Digital Art</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="btn-primary">Generate My Soulmate Portrait</button>
+                        </form>
+                    </div>
+
+                    <div class="generator-preview">
+                        <h2>Preview Area</h2>
+                        <div class="preview-container">
+                            <div class="preview-placeholder">
+                                <img src="https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?w=400&h=500&fit=crop" alt="AI generation preview" loading="lazy">
+                                <p>After filling in the information on the left, your AI-generated portrait will appear here</p>
+                            </div>
+                        </div>
+                        
+                        <div class="generation-tips">
+                            <h3>Generation Tips</h3>
+                            <ul>
+                                <li>The more detailed your description, the more accurate the generated portrait</li>
+                                <li>Try different styles and settings multiple times</li>
+                                <li>Save your favorite settings for future use</li>
+                                <li>Download high-resolution versions after generation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-showcase">
+            <div class="container">
+                <h2>AI Generator Feature Highlights</h2>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=300&h=200&fit=crop" alt="Smart algorithms" loading="lazy">
+                        <h3>Smart Algorithms</h3>
+                        <p>Using the latest generative AI technology combined with deep learning and neural networks, ensuring each generated portrait is unique and high quality.</p>
+                    </div>
+                    <div class="feature-item">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=200&fit=crop" alt="Multiple styles" loading="lazy">
+                        <h3>Multiple Styles</h3>
+                        <p>Supports realistic, anime, oil painting, watercolor, sketch, and other artistic styles to meet different users' aesthetic preferences and needs.</p>
+                    </div>
+                    <div class="feature-item">
+                        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=300&h=200&fit=crop" alt="Personal customization" loading="lazy">
+                        <h3>Personal Customization</h3>
+                        <p>Based on your zodiac sign, personality preferences, appearance descriptions and other information, AI intelligently analyzes to generate the partner image that best matches your heart.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Soulmate Drawing</h3>
+                    <p>Professional AI soulmate drawing service</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Related Links</h4>
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/pages/gallery.html">Gallery</a></li>
+                        <li><a href="/pages/about.html">About Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Soulmate Drawing Online. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://soulmate-drawing.online/sitemap.xml
+
+# Optimization directives
+Crawl-delay: 1
+
+# Block unnecessary paths for better crawl efficiency
+Disallow: /assets/
+Disallow: /*.css$
+Disallow: /*.js$
+Disallow: /private/
+Disallow: /tmp/
